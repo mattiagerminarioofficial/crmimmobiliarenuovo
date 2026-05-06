@@ -1,0 +1,108 @@
+{
+  "name": "Cliente",
+  "type": "object",
+  "properties": {
+    "nome": {
+      "type": "string",
+      "description": "Nome del cliente"
+    },
+    "cognome": {
+      "type": "string",
+      "description": "Cognome del cliente"
+    },
+    "email": {
+      "type": "string",
+      "description": "Email del cliente"
+    },
+    "telefono": {
+      "type": "string",
+      "description": "Numero di telefono"
+    },
+    "whatsapp": {
+      "type": "string",
+      "description": "Numero WhatsApp"
+    },
+    "tipo": {
+      "type": "string",
+      "enum": [
+        "acquirente",
+        "venditore",
+        "affittuario",
+        "proprietario",
+        "investitore"
+      ],
+      "description": "Tipo di cliente"
+    },
+    "stato": {
+      "type": "string",
+      "enum": [
+        "attivo",
+        "in_trattativa",
+        "chiuso",
+        "archiviato",
+        "inattivo"
+      ],
+      "default": "attivo",
+      "description": "Stato del cliente"
+    },
+    "budget_min": {
+      "type": "number",
+      "description": "Budget minimo \u20ac"
+    },
+    "budget_max": {
+      "type": "number",
+      "description": "Budget massimo \u20ac"
+    },
+    "zone_interesse": {
+      "type": "string",
+      "description": "Zone di interesse"
+    },
+    "note": {
+      "type": "string",
+      "description": "Note libere"
+    },
+    "agente_assegnato": {
+      "type": "string",
+      "description": "Email agente assegnato"
+    },
+    "cartella_id": {
+      "type": "string",
+      "description": "ID cartella"
+    },
+    "fonte": {
+      "type": "string",
+      "enum": [
+        "passaparola",
+        "portale_web",
+        "social",
+        "agenzia",
+        "telefono",
+        "altro"
+      ],
+      "description": "Fonte di acquisizione"
+    },
+    "priorita": {
+      "type": "string",
+      "enum": [
+        "alta",
+        "media",
+        "bassa"
+      ],
+      "default": "media"
+    },
+    "data_primo_contatto": {
+      "type": "string",
+      "format": "date"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "nome",
+    "cognome"
+  ]
+}

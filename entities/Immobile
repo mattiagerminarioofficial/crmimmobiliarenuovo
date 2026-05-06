@@ -1,0 +1,136 @@
+{
+  "name": "Immobile",
+  "type": "object",
+  "properties": {
+    "titolo": {
+      "type": "string",
+      "description": "Titolo dell'annuncio"
+    },
+    "tipo": {
+      "type": "string",
+      "enum": [
+        "appartamento",
+        "villa",
+        "ufficio",
+        "negozio",
+        "garage",
+        "terreno",
+        "magazzino",
+        "rustico",
+        "altro"
+      ],
+      "description": "Tipologia immobile"
+    },
+    "categoria": {
+      "type": "string",
+      "enum": [
+        "vendita",
+        "affitto",
+        "nuova_costruzione"
+      ],
+      "description": "Categoria"
+    },
+    "stato": {
+      "type": "string",
+      "enum": [
+        "disponibile",
+        "in_trattativa",
+        "venduto",
+        "affittato",
+        "ritirato",
+        "archiviato"
+      ],
+      "default": "disponibile"
+    },
+    "indirizzo": {
+      "type": "string"
+    },
+    "citta": {
+      "type": "string"
+    },
+    "provincia": {
+      "type": "string"
+    },
+    "cap": {
+      "type": "string"
+    },
+    "prezzo": {
+      "type": "number",
+      "description": "Prezzo \u20ac"
+    },
+    "superficie_mq": {
+      "type": "number"
+    },
+    "locali": {
+      "type": "number"
+    },
+    "bagni": {
+      "type": "number"
+    },
+    "piano": {
+      "type": "string"
+    },
+    "anno_costruzione": {
+      "type": "number"
+    },
+    "classe_energetica": {
+      "type": "string",
+      "enum": [
+        "A4",
+        "A3",
+        "A2",
+        "A1",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ]
+    },
+    "caratteristiche": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "descrizione": {
+      "type": "string"
+    },
+    "note_interne": {
+      "type": "string"
+    },
+    "foto_urls": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "proprietario_id": {
+      "type": "string",
+      "description": "ID cliente proprietario"
+    },
+    "agente_assegnato": {
+      "type": "string"
+    },
+    "cartella_id": {
+      "type": "string"
+    },
+    "progetto_id": {
+      "type": "string",
+      "description": "ID progetto cantiere"
+    },
+    "commissione_perc": {
+      "type": "number",
+      "description": "Percentuale commissione"
+    },
+    "spese_condominiali": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "titolo",
+    "tipo",
+    "categoria"
+  ]
+}

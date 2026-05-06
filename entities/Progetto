@@ -1,0 +1,87 @@
+{
+  "name": "Progetto",
+  "type": "object",
+  "properties": {
+    "nome": {
+      "type": "string",
+      "description": "Nome del progetto/cantiere"
+    },
+    "tipo": {
+      "type": "string",
+      "enum": [
+        "nuova_costruzione",
+        "ristrutturazione",
+        "lottizzazione",
+        "complesso_residenziale",
+        "commerciale"
+      ],
+      "description": "Tipo di progetto"
+    },
+    "stato": {
+      "type": "string",
+      "enum": [
+        "pianificazione",
+        "in_costruzione",
+        "completato",
+        "venduto",
+        "archiviato"
+      ],
+      "default": "pianificazione"
+    },
+    "indirizzo": {
+      "type": "string"
+    },
+    "citta": {
+      "type": "string"
+    },
+    "provincia": {
+      "type": "string"
+    },
+    "costruttore": {
+      "type": "string"
+    },
+    "data_inizio": {
+      "type": "string",
+      "format": "date"
+    },
+    "data_fine_prevista": {
+      "type": "string",
+      "format": "date"
+    },
+    "unita_totali": {
+      "type": "number",
+      "description": "Numero totale di unit\u00e0"
+    },
+    "unita_disponibili": {
+      "type": "number"
+    },
+    "prezzo_min": {
+      "type": "number"
+    },
+    "prezzo_max": {
+      "type": "number"
+    },
+    "descrizione": {
+      "type": "string"
+    },
+    "note": {
+      "type": "string"
+    },
+    "foto_urls": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "cartella_id": {
+      "type": "string"
+    },
+    "agente_assegnato": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "nome",
+    "tipo"
+  ]
+}

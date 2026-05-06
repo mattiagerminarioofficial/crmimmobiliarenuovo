@@ -1,0 +1,51 @@
+{
+  "name": "TemplatMessaggio",
+  "type": "object",
+  "properties": {
+    "nome": {
+      "type": "string",
+      "description": "Nome del template"
+    },
+    "canale": {
+      "type": "string",
+      "enum": [
+        "email",
+        "whatsapp",
+        "sms"
+      ],
+      "description": "Canale di invio"
+    },
+    "categoria": {
+      "type": "string",
+      "enum": [
+        "primo_contatto",
+        "follow_up",
+        "conferma_visita",
+        "promemoria_visita",
+        "proposta",
+        "ringraziamento",
+        "scadenza_contratto",
+        "auguri",
+        "altro"
+      ],
+      "description": "Categoria template"
+    },
+    "oggetto": {
+      "type": "string",
+      "description": "Oggetto email"
+    },
+    "corpo": {
+      "type": "string",
+      "description": "Testo del messaggio con variabili {{nome}}, {{immobile}}, {{data}}"
+    },
+    "attivo": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "nome",
+    "canale",
+    "corpo"
+  ]
+}

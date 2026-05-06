@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 98%;
+    --foreground: 0 0% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+    --primary: 36 45% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 40 20% 94%;
+    --secondary-foreground: 0 0% 20%;
+    --muted: 40 15% 93%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 36 45% 60%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 40 15% 88%;
+    --input: 40 15% 88%;
+    --ring: 36 45% 60%;
+    --radius: 0.75rem;
+    --gold: 36 60% 55%;
+    --gold-light: 40 55% 90%;
+    --cream: 40 33% 98%;
+    --sidebar-bg: 0 0% 10%;
+    --sidebar-text: 40 20% 90%;
+  }
+
+  .dark {
+    --background: 0 0% 8%;
+    --foreground: 40 20% 92%;
+    --card: 0 0% 11%;
+    --card-foreground: 40 20% 92%;
+    --popover: 0 0% 11%;
+    --popover-foreground: 40 20% 92%;
+    --primary: 36 55% 58%;
+    --primary-foreground: 0 0% 10%;
+    --secondary: 0 0% 16%;
+    --secondary-foreground: 40 20% 85%;
+    --muted: 0 0% 16%;
+    --muted-foreground: 0 0% 55%;
+    --accent: 36 55% 58%;
+    --accent-foreground: 0 0% 10%;
+    --destructive: 0 62% 40%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 36 55% 58%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-inter;
+  }
+  h1, h2, h3 {
+    @apply font-playfair;
+  }
+}
+
+.font-playfair {
+  font-family: 'Playfair Display', serif;
+}
+.font-inter {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  background: hsl(var(--sidebar-bg));
+  color: hsl(var(--sidebar-text));
+}
+
+/* Gold accent */
+.text-gold {
+  color: hsl(var(--gold));
+}
+.bg-gold {
+  background-color: hsl(var(--gold));
+}
+.bg-gold-light {
+  background-color: hsl(var(--gold-light));
+}
+.border-gold {
+  border-color: hsl(var(--gold));
+}
+
+/* Smooth transitions */
+* {
+  transition-property: color, background-color, border-color, box-shadow, opacity, transform;
+  transition-duration: 150ms;
+  transition-timing-function: ease;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary));
+}
+
+/* Status badge */
+.status-attivo { @apply bg-emerald-100 text-emerald-700 border border-emerald-200; }
+.status-inattivo { @apply bg-gray-100 text-gray-600 border border-gray-200; }
+.status-trattativa { @apply bg-amber-100 text-amber-700 border border-amber-200; }
+.status-chiuso { @apply bg-blue-100 text-blue-700 border border-blue-200; }
+.status-archiviato { @apply bg-red-100 text-red-600 border border-red-200; }

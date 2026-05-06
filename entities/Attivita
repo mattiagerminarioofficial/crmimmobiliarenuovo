@@ -1,0 +1,68 @@
+{
+  "name": "Attivita",
+  "type": "object",
+  "properties": {
+    "titolo": {
+      "type": "string"
+    },
+    "tipo": {
+      "type": "string",
+      "enum": [
+        "chiamata",
+        "email",
+        "whatsapp",
+        "riunione",
+        "visita",
+        "follow_up",
+        "scadenza",
+        "altro"
+      ],
+      "description": "Tipo di attivit\u00e0"
+    },
+    "stato": {
+      "type": "string",
+      "enum": [
+        "da_fare",
+        "in_corso",
+        "completata",
+        "annullata"
+      ],
+      "default": "da_fare"
+    },
+    "priorita": {
+      "type": "string",
+      "enum": [
+        "alta",
+        "media",
+        "bassa"
+      ],
+      "default": "media"
+    },
+    "cliente_id": {
+      "type": "string"
+    },
+    "immobile_id": {
+      "type": "string"
+    },
+    "contratto_id": {
+      "type": "string"
+    },
+    "data_scadenza": {
+      "type": "string",
+      "format": "date"
+    },
+    "ora": {
+      "type": "string"
+    },
+    "note": {
+      "type": "string"
+    },
+    "agente_assegnato": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "titolo",
+    "tipo"
+  ]
+}

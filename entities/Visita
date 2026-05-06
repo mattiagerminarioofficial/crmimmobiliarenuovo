@@ -1,0 +1,61 @@
+{
+  "name": "Visita",
+  "type": "object",
+  "properties": {
+    "cliente_id": {
+      "type": "string",
+      "description": "ID cliente"
+    },
+    "immobile_id": {
+      "type": "string",
+      "description": "ID immobile"
+    },
+    "data": {
+      "type": "string",
+      "format": "date"
+    },
+    "ora": {
+      "type": "string"
+    },
+    "durata_minuti": {
+      "type": "number",
+      "default": 60
+    },
+    "stato": {
+      "type": "string",
+      "enum": [
+        "programmata",
+        "completata",
+        "annullata",
+        "rinviata"
+      ],
+      "default": "programmata"
+    },
+    "esito": {
+      "type": "string",
+      "enum": [
+        "molto_interessato",
+        "interessato",
+        "non_interessato",
+        "in_valutazione",
+        "offerta_presentata"
+      ],
+      "description": "Esito della visita"
+    },
+    "note": {
+      "type": "string"
+    },
+    "agente_assegnato": {
+      "type": "string"
+    },
+    "promemoria_inviato": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "cliente_id",
+    "immobile_id",
+    "data"
+  ]
+}

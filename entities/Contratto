@@ -1,0 +1,82 @@
+{
+  "name": "Contratto",
+  "type": "object",
+  "properties": {
+    "numero": {
+      "type": "string",
+      "description": "Numero contratto"
+    },
+    "tipo": {
+      "type": "string",
+      "enum": [
+        "proposta_acquisto",
+        "compromesso",
+        "rogito",
+        "contratto_affitto",
+        "mandato_vendita",
+        "mandato_affitto"
+      ],
+      "description": "Tipo di contratto"
+    },
+    "stato": {
+      "type": "string",
+      "enum": [
+        "bozza",
+        "inviato",
+        "firmato",
+        "scaduto",
+        "annullato"
+      ],
+      "default": "bozza"
+    },
+    "cliente_id": {
+      "type": "string",
+      "description": "ID cliente"
+    },
+    "immobile_id": {
+      "type": "string",
+      "description": "ID immobile"
+    },
+    "data_stipula": {
+      "type": "string",
+      "format": "date"
+    },
+    "data_scadenza": {
+      "type": "string",
+      "format": "date"
+    },
+    "valore": {
+      "type": "number",
+      "description": "Valore contratto \u20ac"
+    },
+    "commissione": {
+      "type": "number",
+      "description": "Commissione agente \u20ac"
+    },
+    "note": {
+      "type": "string"
+    },
+    "allegati_urls": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "agente_assegnato": {
+      "type": "string"
+    },
+    "cartella_id": {
+      "type": "string"
+    },
+    "notaio": {
+      "type": "string"
+    },
+    "condizioni": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "tipo",
+    "cliente_id"
+  ]
+}

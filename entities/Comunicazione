@@ -1,0 +1,57 @@
+{
+  "name": "Comunicazione",
+  "type": "object",
+  "properties": {
+    "cliente_id": {
+      "type": "string"
+    },
+    "canale": {
+      "type": "string",
+      "enum": [
+        "email",
+        "whatsapp",
+        "sms",
+        "telefono",
+        "altro"
+      ]
+    },
+    "direzione": {
+      "type": "string",
+      "enum": [
+        "inviato",
+        "ricevuto"
+      ],
+      "default": "inviato"
+    },
+    "oggetto": {
+      "type": "string"
+    },
+    "testo": {
+      "type": "string"
+    },
+    "data_invio": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "stato": {
+      "type": "string",
+      "enum": [
+        "inviato",
+        "consegnato",
+        "letto",
+        "fallito"
+      ],
+      "default": "inviato"
+    },
+    "template_id": {
+      "type": "string"
+    },
+    "agente": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "cliente_id",
+    "canale"
+  ]
+}

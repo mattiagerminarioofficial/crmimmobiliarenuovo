@@ -1,0 +1,52 @@
+{
+  "name": "Cartella",
+  "type": "object",
+  "properties": {
+    "nome": {
+      "type": "string",
+      "description": "Nome della cartella"
+    },
+    "tipo": {
+      "type": "string",
+      "enum": [
+        "sistema",
+        "personalizzata"
+      ],
+      "default": "personalizzata"
+    },
+    "categoria": {
+      "type": "string",
+      "enum": [
+        "clienti",
+        "immobili",
+        "contratti",
+        "progetti",
+        "generale"
+      ],
+      "description": "Categoria di appartenenza"
+    },
+    "colore": {
+      "type": "string",
+      "description": "Colore hex della cartella"
+    },
+    "icona": {
+      "type": "string",
+      "description": "Nome icona Lucide"
+    },
+    "descrizione": {
+      "type": "string"
+    },
+    "parent_id": {
+      "type": "string",
+      "description": "ID cartella padre (per sottocartelle)"
+    },
+    "ordine": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "nome",
+    "categoria"
+  ]
+}
